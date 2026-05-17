@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Погода в Нижегородской области</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>☀️ Погода в Нижегородской области</h1>
+        
+        <div class="city-selector">
+            <select id="citySelect">
+                <!-- Опции будут добавлены через JavaScript -->
+            </select>
+        </div>
+
+        <div class="weather-panels">
+            <!-- Левая панель: Погода на сегодня -->
+            <div class="today-panel">
+                <div class="today-header">
+                    <h2>Сегодня</h2>
+                    <div class="today-date" id="todayDate"></div>
+                </div>
+                <div class="weather-main">
+                    <div class="weather-icon" id="todayIcon"></div>
+                    <div class="temperature" id="todayTemp">--°</div>
+                </div>
+                <div class="description" id="todayDesc">Загрузка...</div>
+                <div class="details">
+                    <div class="detail-item">
+                        <span class="detail-label">Влажность</span>
+                        <span class="detail-value" id="humidity">--%</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Ветер</span>
+                        <span class="detail-value" id="windSpeed">-- м/с</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Давление</span>
+                        <span class="detail-value" id="pressure">-- мм рт.ст.</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Восход</span>
+                        <span class="detail-value" id="sunrise">--:--</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Правая панель: Прогноз на 5 дней -->
+            <div class="forecast-panel">
+                <h2>Прогноз на 5 дней</h2>
+                <div class="forecast-list" id="forecastList">
+                    <!-- Прогноз будет добавлен через JavaScript -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
